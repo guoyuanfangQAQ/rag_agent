@@ -101,3 +101,8 @@ if __name__ == '__main__':
     service = KnowledgeBaseService()
     r = service.upload_by_str("周杰轮222", "testfile")
     print(r)
+
+    # 获取所有数据
+    data = service.chroma.get()
+
+    print(data)
